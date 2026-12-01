@@ -116,7 +116,7 @@ uv run pytest               # requires 100% branch coverage
 uv run prek run --all-files # lint, format, spelling, type-check, file-size limits
 ```
 
-The hooks run with [prek](https://github.com/j178/prek), which reads `.pre-commit-config.yaml`. Run `uv run prek install` once to run them on every commit. They run ruff, codespell, [loq](https://github.com/jakekaplan/loq) for a 500-line limit on each file, and pyright in strict mode on the package and the tests.
+The hooks run with [prek](https://github.com/j178/prek), which reads `.pre-commit-config.yaml`. Run `uv run prek install` once to run them on every commit. They run ruff, codespell, [loq](https://github.com/jakekaplan/loq) for a 500-line limit on each file, and [ty](https://github.com/astral-sh/ty) on the package and the tests.
 
 CI runs the tests and every hook on every push to `main` and on every pull request.
 
