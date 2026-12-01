@@ -23,13 +23,13 @@ dev = [
     "codespell>=2.4.3",
     "loq>=0.2.0",
     "prek>=0.5.10",
-    "pyright>=1.1.414",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
     "pytest-xdist>=3.8.0",
     "pytest-env>=1.8.5",
     "ruff>=0.17.5",
+    "ty>=1",
     "types-requests>=2.33.0.20261030",
 ]
 
@@ -73,12 +73,6 @@ exclude_also = [
 
 [tool.coverage.run]
 source = ["src/etrade_mcp", "tests"]
-
-[tool.pyright]
-include = ["src", "tests"]
-typeCheckingMode = "strict"
-venvPath = "."
-venv = ".venv"
 
 [tool.codespell]
 # E*TRADE's own API examples spell it this way, and the tests copy them.
