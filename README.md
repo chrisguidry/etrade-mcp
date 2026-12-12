@@ -12,7 +12,7 @@ Ask your AI assistant questions like:
 - "What's the current price of Apple stock?"
 - "What dividends did I get last month?"
 
-The server has seven tools, and every one of them only reads:
+The server provides these read-only tools.
 
 - `list_profiles`: the E\*TRADE logins the server is configured for
 - `list_accounts`: the open accounts for one profile
